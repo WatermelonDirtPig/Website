@@ -1,0 +1,32 @@
+project:
+  type: website
+  output-dir: _site
+  render:
+    - index.qmd
+    - about.qmd
+  resources:
+    - site-content.js
+    - app.js
+    - favicon.svg
+
+website:
+  title: "Zack Ning — Personal research lab"
+  description: "Zack Ning’s research in combinatorial testing, agentic AI systems, cybersecurity, and passive RF sensing."
+  navbar: false
+  search: false
+
+format:
+  html:
+    theme: none
+    minimal: true
+    css: styles.css
+    toc: false
+    anchor-sections: false
+    include-in-header:
+      text: |
+        <meta name="theme-color" content="#080b10">
+        <link rel="icon" href="favicon.svg" type="image/svg+xml">
+        <script defer src="site-content.js"></script>
+        <script defer src="app.js"></script>
+
+lang: en

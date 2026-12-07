@@ -1,0 +1,47 @@
+---
+pagetitle: "Research notes — Zack Ning"
+title: ""
+---
+
+```{=html}
+<main class="field-notes">
+<a href="index.html">Back to the lab</a>
+<p class="eyebrow">ZACK NING / RESEARCH NOTES</p>
+<h1>Questions<br>worth following.</h1>
+<p>My work connects three research directions: how we select security evidence, how AI workers coordinate around it, and how physical motion becomes a signal we can study.</p>
+</main>
+```
+
+::: {.field-notes style="padding-top:0"}
+
+## CIT: choosing informative interactions
+
+Combinatorial interaction testing offers a way to reason about coverage when exhaustive testing is too expensive. My CIT project explores whether selecting security scenarios or telemetry examples for interaction coverage can help machine-learning systems generalize.
+
+The current work includes an Enterprise ATT&CK catalog, conditional dependency analysis, a typed event-graph prototype, and a recorded-telemetry source inventory. A shared platform label is a candidate relationship; validating an executable sequence requires state, prerequisites, and context.
+
+**Open question:** Does improved coverage of a defined interaction model produce better results on held-out, real security telemetry under matched budgets?
+
+## Agentic AI Harness: coordinating work with evidence
+
+The harness explores task decomposition, dependency-aware scheduling, selected context transfer, semantic review, and independently checked outcomes. Workers propose work; host controls govern execution; accepted claims retain their connection to evidence.
+
+The implementation makes those boundaries inspectable. Its demonstrations provide concrete cases for studying the architecture, while the benefit of each review stage and of agent multiplicity remains an empirical question.
+
+**Open question:** Which combinations of decomposition, context selection, and verification improve reliability enough to justify their resource cost?
+
+## SOCOM Ignite: reading motion through RF
+
+My SOCOM Ignite project explores passive radar and micro-Doppler signatures associated with drone rotors and bird wings. The work includes synthetic complex-I/Q data, interactive 3D kinematics, and MATLAB receiver experiments.
+
+The signal models connect moving scatterers to bistatic path geometry. Reproducible simulations make it possible to study clutter, noise, detection thresholds, and the limits of a chosen observation model. They do not establish calibrated field range or real-world classification accuracy.
+
+**Open question:** Which motion signatures remain distinguishable as geometry, noise, clutter, and receiver conditions change?
+
+## The connecting thread
+
+Across these projects, I keep returning to the same ideas: choose informative evidence, preserve the relationships that explain it, and test what the result actually supports.
+
+[Explore the research graph](index.html#mind)
+
+:::
