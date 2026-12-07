@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.11.9">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+
+<title>Research notes — Zack Ning – Zack Ning — Personal research lab</title>
+<style>
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+.display.math{display: block; text-align: center; margin: 0.5rem auto;}
+</style>
+
+
+<meta name="theme-color" content="#080b10">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<script defer="" src="site-content.js"></script>
+<script defer="" src="app.js"></script>
+
+
+<link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+
+
+
+
+<main class="field-notes"><header id="title-block-header" class="quarto-title-block"></header>
+<a href="index.html">Back to the lab</a>
+<p class="eyebrow">ZACK NING / RESEARCH NOTES</p>
+<h1>Questions<br>worth following.</h1>
+<p>My work connects three research directions: how we select security evidence, how AI workers coordinate around it, and how physical motion becomes a signal we can study.</p>
+</main>
+<div class="field-notes" style="padding-top:0">
+<h2 id="cit-choosing-informative-interactions">CIT: choosing informative interactions</h2>
+<p>Combinatorial interaction testing offers a way to reason about coverage when exhaustive testing is too expensive. My CIT project explores whether selecting security scenarios or telemetry examples for interaction coverage can help machine-learning systems generalize.</p>
+<p>The current work includes an Enterprise ATT&amp;CK catalog, conditional dependency analysis, a typed event-graph prototype, and a recorded-telemetry source inventory. A shared platform label is a candidate relationship; validating an executable sequence requires state, prerequisites, and context.</p>
+<p><strong>Open question:</strong> Does improved coverage of a defined interaction model produce better results on held-out, real security telemetry under matched budgets?</p>
+<h2 id="agentic-ai-harness-coordinating-work-with-evidence">Agentic AI Harness: coordinating work with evidence</h2>
+<p>The harness explores task decomposition, dependency-aware scheduling, selected context transfer, semantic review, and independently checked outcomes. Workers propose work; host controls govern execution; accepted claims retain their connection to evidence.</p>
+<p>The implementation makes those boundaries inspectable. Its demonstrations provide concrete cases for studying the architecture, while the benefit of each review stage and of agent multiplicity remains an empirical question.</p>
+<p><strong>Open question:</strong> Which combinations of decomposition, context selection, and verification improve reliability enough to justify their resource cost?</p>
+<h2 id="socom-ignite-reading-motion-through-rf">SOCOM Ignite: reading motion through RF</h2>
+<p>My SOCOM Ignite project explores passive radar and micro-Doppler signatures associated with drone rotors and bird wings. The work includes synthetic complex-I/Q data, interactive 3D kinematics, and MATLAB receiver experiments.</p>
+<p>The signal models connect moving scatterers to bistatic path geometry. Reproducible simulations make it possible to study clutter, noise, detection thresholds, and the limits of a chosen observation model. They do not establish calibrated field range or real-world classification accuracy.</p>
+<p><strong>Open question:</strong> Which motion signatures remain distinguishable as geometry, noise, clutter, and receiver conditions change?</p>
+<h2 id="the-connecting-thread">The connecting thread</h2>
+<p>Across these projects, I keep returning to the same ideas: choose informative evidence, preserve the relationships that explain it, and test what the result actually supports.</p>
+<p><a href="index.html#mind">Explore the research graph</a></p>
+</div>
+
+
+
+
+
+
+</body></html>
